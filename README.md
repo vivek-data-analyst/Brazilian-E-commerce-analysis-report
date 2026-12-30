@@ -1,4 +1,4 @@
-#  Brazilian E-Commerce Sales Analysis
+#  Brazilian E-Commerce  Analysis
 
 ## 📌 Project Overview
 
